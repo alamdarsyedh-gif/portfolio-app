@@ -5,7 +5,7 @@ export default function Landing() {
     <div style={{ padding: 40, textAlign: 'center', fontFamily: 'Arial, sans-serif' }}>
       <h1 style={{ color: '#1d4ed8' }}>Welcome to My Portfolio</h1>
       <p style={{ fontSize: 18, maxWidth: 600, margin: '20px auto' }}>
-        I'm Alamdar Syed — banking operations professional and application developer based in Toronto.
+        I'm Alamdar Syed — banking operations professional and application developer based in Toronto. Welcome to my newly updated site!
       </p>
       <div style={{ marginTop: 30 }}>
         <Link to="/projects">

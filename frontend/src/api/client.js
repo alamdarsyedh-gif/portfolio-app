@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const client = axios.create({ baseURL: 'http://localhost:5000/api' });
+const client = axios.create({ baseURL: 'https://portfolio-app-dxwr.onrender.com/api' });
 
 client.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
